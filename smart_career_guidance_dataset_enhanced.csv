@@ -1,0 +1,1001 @@
+interests,education,recommended_job
+"['analytics', 'science']",10th pass,Machine Learning Intern
+"['finance', 'science', 'patience']",12th pass,Data Analyst
+"['sales', 'outdoor work']",12th pass,Photographer Assistant
+"['sales', 'marketing', 'communication', 'outdoor work']",graduate,Digital Marketer
+"['coding', 'marketing', 'outdoor work', 'teaching']",10th pass,Tally Accountant
+"['creative', 'patience', 'sales']",10th pass,Library Assistant
+"['outdoor work', 'creative', 'analytics']",graduate,SEO Analyst
+"['patience', 'coding']",12th pass,Data Entry Operator
+"['hygiene', 'marketing', 'coding']",10th pass,Cybersecurity Assistant
+"['coding', 'communication', 'analytics']",10th pass,Solar Panel Installer
+"['mechanical', 'writing', 'sales', 'marketing']",10th pass,Police Constable
+"['healthcare', 'teaching', 'patience', 'design']",12th pass,Network Administrator
+"['outdoor work', 'writing']",graduate,Web Developer
+"['design', 'coding', 'teaching']",graduate,Online Tutor
+"['healthcare', 'science']",graduate,Technical Support Specialist
+"['technical', 'analytics', 'marketing']",12th pass,Network Administrator
+"['writing', 'coding', 'hygiene']",graduate,Mobile Repair Technician
+"['writing', 'mechanical']",12th pass,Retail Sales Associate
+"['outdoor work', 'hygiene', 'science', 'sales']",10th pass,E-commerce Executive
+"['patience', 'marketing', 'healthcare', 'design']",graduate,Content Writer
+"['analytics', 'mechanical', 'healthcare', 'design']",10th pass,Graphic Designer
+"['finance', 'mechanical', 'outdoor work', 'technical']",12th pass,Computer Operator
+"['hygiene', 'mechanical', 'technical']",graduate,DevOps Associate
+"['outdoor work', 'science', 'communication', 'patience']",10th pass,Bakery Assistant
+"['mechanical', 'technical', 'marketing', 'patience']",graduate,Online Course Instructor
+"['science', 'technical', 'finance']",10th pass,Data Analyst
+"['creative', 'design', 'healthcare']",10th pass,Graphic Designer
+"['hygiene', 'technical', 'finance']",10th pass,Graphic Designer
+"['sales', 'healthcare', 'communication', 'marketing']",12th pass,Data Entry Operator
+"['coding', 'writing', 'teaching']",graduate,Machine Learning Intern
+"['healthcare', 'creative']",10th pass,Data Entry Operator
+"['creative', 'teaching', 'marketing', 'finance']",graduate,Data Entry Operator
+"['mechanical', 'patience', 'outdoor work', 'creative']",graduate,Retail Sales Associate
+"['teaching', 'healthcare', 'coding', 'writing']",10th pass,Computer Operator
+"['communication', 'finance', 'healthcare']",graduate,Security Guard
+"['writing', 'hygiene']",graduate,Telecaller
+"['finance', 'hygiene']",12th pass,Front Office Executive
+"['analytics', 'coding', 'sales']",12th pass,Video Editor
+"['healthcare', 'patience', 'creative', 'sales']",10th pass,Tailor
+"['technical', 'design', 'outdoor work', 'hygiene']",12th pass,DevOps Associate
+"['teaching', 'finance', 'technical', 'hygiene']",10th pass,DTP Operator
+"['marketing', 'writing', 'finance']",10th pass,Content Writer
+"['coding', 'marketing']",graduate,Front Office Executive
+"['patience', 'finance', 'marketing', 'technical']",graduate,Video Editor
+"['finance', 'sales']",10th pass,Network Administrator
+"['marketing', 'technical', 'creative', 'coding']",graduate,Online Course Instructor
+"['patience', 'teaching', 'communication', 'marketing']",12th pass,Tour Guide
+"['technical', 'teaching', 'healthcare', 'finance']",12th pass,Tally Accountant
+"['outdoor work', 'coding', 'sales', 'patience']",12th pass,Technical Support Specialist
+"['science', 'writing', 'teaching']",graduate,Security Guard
+"['coding', 'healthcare', 'mechanical']",12th pass,Technical Support Specialist
+"['communication', 'finance']",10th pass,Data Analyst
+"['technical', 'hygiene', 'finance', 'analytics']",graduate,Online Tutor
+"['healthcare', 'outdoor work', 'technical', 'writing']",graduate,ANM Nurse
+"['creative', 'patience', 'healthcare', 'outdoor work']",12th pass,Police Constable
+"['finance', 'outdoor work']",10th pass,Auto Mechanic
+"['design', 'healthcare', 'technical', 'teaching']",12th pass,DevOps Associate
+"['science', 'communication']",12th pass,Police Constable
+"['writing', 'design', 'teaching', 'healthcare']",graduate,Online Tutor
+"['outdoor work', 'mechanical', 'writing']",10th pass,DevOps Associate
+"['outdoor work', 'coding', 'marketing', 'technical']",12th pass,Nursing Assistant
+"['analytics', 'design', 'coding']",10th pass,Electrician Apprentice
+"['science', 'healthcare', 'sales', 'communication']",10th pass,DevOps Associate
+"['sales', 'hygiene']",graduate,Python Programmer
+"['finance', 'marketing', 'communication', 'creative']",graduate,Childcare Worker
+"['healthcare', 'creative', 'finance', 'design']",10th pass,Mobile App Developer
+"['design', 'finance', 'outdoor work']",10th pass,Photographer Assistant
+"['technical', 'healthcare', 'creative']",graduate,Blog Writer
+"['writing', 'science', 'healthcare', 'patience']",12th pass,Tailor
+"['finance', 'design', 'science']",graduate,Web Developer
+"['finance', 'healthcare', 'coding']",10th pass,Hotel Receptionist
+"['healthcare', 'creative']",graduate,Customer Support Executive
+"['creative', 'technical']",10th pass,Computer Operator
+"['patience', 'marketing', 'creative', 'analytics']",graduate,Content Writer
+"['writing', 'hygiene', 'analytics', 'sales']",graduate,Electrician Apprentice
+"['outdoor work', 'creative']",10th pass,Graphic Designer
+"['teaching', 'mechanical', 'marketing', 'design']",graduate,Childcare Worker
+"['patience', 'communication', 'science', 'writing']",graduate,Delivery Executive
+"['hygiene', 'mechanical', 'outdoor work', 'analytics']",12th pass,Digital Marketer
+"['marketing', 'mechanical']",12th pass,Blog Writer
+"['outdoor work', 'communication']",10th pass,SEO Analyst
+"['communication', 'writing', 'sales', 'outdoor work']",graduate,Mobile App Developer
+"['creative', 'patience', 'coding']",graduate,Python Programmer
+"['finance', 'hygiene', 'creative', 'patience']",12th pass,Digital Marketer
+"['healthcare', 'hygiene', 'design']",10th pass,Social Media Manager
+"['creative', 'coding', 'patience']",10th pass,Customer Support Executive
+"['hygiene', 'design']",12th pass,Police Constable
+"['sales', 'patience', 'coding']",graduate,Computer Operator
+"['mechanical', 'marketing', 'creative']",12th pass,Tally Accountant
+"['sales', 'marketing', 'coding']",graduate,Library Assistant
+"['coding', 'marketing', 'finance']",12th pass,Graphic Designer
+"['analytics', 'coding']",10th pass,Video Editor
+"['healthcare', 'finance', 'writing', 'coding']",12th pass,E-commerce Executive
+"['sales', 'communication']",graduate,Lab Assistant
+"['mechanical', 'writing', 'technical', 'design']",graduate,Technical Support Specialist
+"['design', 'finance', 'communication', 'science']",graduate,ANM Nurse
+"['design', 'sales', 'writing']",12th pass,SEO Analyst
+"['teaching', 'finance']",12th pass,Graphic Designer
+"['outdoor work', 'coding', 'creative']",12th pass,Blog Writer
+"['technical', 'science', 'sales']",10th pass,Nursing Assistant
+"['healthcare', 'outdoor work']",graduate,Library Assistant
+"['coding', 'mechanical', 'sales']",10th pass,Data Entry Operator
+"['healthcare', 'outdoor work']",12th pass,Mobile App Developer
+"['finance', 'hygiene', 'teaching', 'healthcare']",graduate,Online Course Instructor
+"['science', 'patience', 'outdoor work', 'communication']",12th pass,Web Developer
+"['communication', 'outdoor work', 'coding', 'writing']",10th pass,Hotel Receptionist
+"['design', 'coding']",graduate,ANM Nurse
+"['writing', 'healthcare', 'communication', 'creative']",12th pass,Security Guard
+"['outdoor work', 'mechanical', 'hygiene']",graduate,Online Course Instructor
+"['writing', 'design']",graduate,Lab Assistant
+"['science', 'outdoor work', 'sales', 'design']",graduate,Mobile Repair Technician
+"['hygiene', 'writing']",graduate,Digital Marketer
+"['healthcare', 'analytics', 'communication', 'marketing']",10th pass,Social Media Manager
+"['coding', 'marketing', 'patience', 'analytics']",12th pass,Delivery Executive
+"['finance', 'sales', 'design', 'healthcare']",12th pass,ANM Nurse
+"['outdoor work', 'patience', 'marketing']",12th pass,Digital Marketer
+"['analytics', 'communication']",graduate,Online Course Instructor
+"['design', 'patience']",10th pass,Beautician
+"['hygiene', 'science', 'sales', 'finance']",10th pass,Beautician
+"['communication', 'analytics']",graduate,Mobile App Developer
+"['teaching', 'creative']",graduate,Mobile App Developer
+"['analytics', 'technical', 'mechanical', 'creative']",graduate,Video Editor
+"['coding', 'hygiene', 'mechanical']",12th pass,Tailor
+"['analytics', 'teaching', 'marketing']",10th pass,Agricultural Field Assistant
+"['mechanical', 'healthcare', 'analytics']",graduate,ANM Nurse
+"['mechanical', 'technical']",12th pass,Primary School Teacher
+"['hygiene', 'healthcare']",graduate,DTP Operator
+"['communication', 'outdoor work', 'creative', 'analytics']",graduate,Cloud Support Associate
+"['creative', 'finance']",graduate,Mobile Repair Technician
+"['writing', 'mechanical', 'teaching']",graduate,Cloud Support Associate
+"['finance', 'creative', 'sales', 'patience']",10th pass,Online Course Instructor
+"['teaching', 'analytics', 'finance', 'communication']",graduate,Delivery Executive
+"['outdoor work', 'analytics', 'communication', 'design']",10th pass,Bakery Assistant
+"['marketing', 'technical', 'finance', 'teaching']",10th pass,Technical Support Specialist
+"['outdoor work', 'design', 'finance']",12th pass,Network Administrator
+"['creative', 'analytics']",10th pass,Content Writer
+"['creative', 'writing', 'marketing', 'mechanical']",graduate,Python Programmer
+"['science', 'coding', 'patience', 'writing']",10th pass,ANM Nurse
+"['communication', 'sales']",graduate,Telecaller
+"['patience', 'design']",10th pass,Computer Operator
+"['patience', 'finance']",graduate,SEO Analyst
+"['healthcare', 'patience']",12th pass,Mobile App Developer
+"['science', 'creative', 'communication', 'marketing']",12th pass,Blog Writer
+"['marketing', 'analytics', 'sales', 'healthcare']",graduate,UI/UX Designer
+"['creative', 'design', 'communication']",12th pass,Social Media Manager
+"['creative', 'mechanical', 'coding']",graduate,DTP Operator
+"['mechanical', 'design', 'creative']",10th pass,DTP Operator
+"['analytics', 'healthcare']",12th pass,UI/UX Designer
+"['patience', 'finance', 'mechanical', 'science']",10th pass,Blog Writer
+"['finance', 'technical']",12th pass,Digital Marketer
+"['marketing', 'patience', 'hygiene']",graduate,Online Tutor
+"['science', 'sales', 'creative']",12th pass,Library Assistant
+"['communication', 'coding', 'technical', 'analytics']",12th pass,Data Entry Operator
+"['teaching', 'marketing', 'creative', 'writing']",graduate,E-commerce Executive
+"['science', 'sales', 'creative', 'coding']",12th pass,Customer Support Executive
+"['sales', 'outdoor work', 'mechanical']",graduate,Agricultural Field Assistant
+"['finance', 'healthcare']",10th pass,Beautician
+"['patience', 'communication', 'healthcare', 'analytics']",10th pass,Python Programmer
+"['sales', 'teaching', 'science', 'coding']",12th pass,UI/UX Designer
+"['science', 'design']",12th pass,Retail Sales Associate
+"['finance', 'science', 'sales', 'design']",10th pass,Cybersecurity Assistant
+"['design', 'writing', 'technical', 'marketing']",10th pass,Video Editor
+"['teaching', 'coding', 'mechanical', 'science']",graduate,Tally Accountant
+"['coding', 'healthcare']",10th pass,Hotel Receptionist
+"['technical', 'teaching', 'writing']",12th pass,Delivery Executive
+"['coding', 'marketing']",10th pass,Primary School Teacher
+"['coding', 'teaching']",graduate,Video Editor
+"['patience', 'creative', 'outdoor work', 'writing']",graduate,Electrician Apprentice
+"['science', 'teaching', 'finance', 'outdoor work']",12th pass,Tailor
+"['sales', 'hygiene']",10th pass,Mobile App Developer
+"['creative', 'patience']",graduate,ANM Nurse
+"['writing', 'sales', 'patience', 'design']",12th pass,Customer Support Executive
+"['analytics', 'coding', 'healthcare']",graduate,Auto Mechanic
+"['teaching', 'finance', 'healthcare']",12th pass,Nursing Assistant
+"['analytics', 'design', 'healthcare']",12th pass,DTP Operator
+"['technical', 'coding', 'outdoor work', 'finance']",10th pass,Nursing Assistant
+"['creative', 'science', 'design', 'teaching']",10th pass,Mobile Repair Technician
+"['healthcare', 'mechanical']",graduate,Python Programmer
+"['writing', 'design', 'sales']",12th pass,Technical Support Specialist
+"['healthcare', 'technical', 'teaching']",10th pass,Digital Marketer
+"['mechanical', 'communication', 'analytics']",12th pass,Tally Accountant
+"['healthcare', 'communication', 'analytics', 'science']",10th pass,Childcare Worker
+"['design', 'healthcare', 'sales', 'mechanical']",10th pass,E-commerce Executive
+"['science', 'outdoor work', 'writing']",12th pass,Solar Panel Installer
+"['technical', 'writing']",graduate,Digital Marketer
+"['technical', 'science', 'outdoor work', 'writing']",graduate,Video Editor
+"['outdoor work', 'technical', 'patience']",10th pass,Childcare Worker
+"['teaching', 'technical']",10th pass,Nursing Assistant
+"['science', 'design', 'patience']",12th pass,ANM Nurse
+"['creative', 'design']",10th pass,Web Developer
+"['science', 'creative']",graduate,Content Writer
+"['finance', 'marketing']",graduate,Lab Assistant
+"['patience', 'analytics', 'design']",10th pass,Customer Support Executive
+"['outdoor work', 'patience', 'technical']",graduate,DTP Operator
+"['hygiene', 'patience', 'analytics', 'design']",12th pass,Front Office Executive
+"['finance', 'design']",graduate,Tally Accountant
+"['creative', 'hygiene', 'mechanical', 'analytics']",12th pass,UI/UX Designer
+"['communication', 'design', 'mechanical']",graduate,Digital Marketer
+"['writing', 'healthcare', 'marketing']",12th pass,Blog Writer
+"['technical', 'communication', 'mechanical', 'analytics']",10th pass,Beautician
+"['creative', 'science']",10th pass,Auto Mechanic
+"['sales', 'hygiene', 'science', 'technical']",10th pass,Web Developer
+"['creative', 'patience']",10th pass,DTP Operator
+"['communication', 'technical', 'science']",12th pass,Photographer Assistant
+"['design', 'creative', 'mechanical']",graduate,Agricultural Field Assistant
+"['marketing', 'outdoor work', 'finance']",10th pass,Network Administrator
+"['outdoor work', 'communication', 'finance']",graduate,SEO Analyst
+"['teaching', 'science', 'patience', 'healthcare']",12th pass,Online Course Instructor
+"['coding', 'patience']",10th pass,Content Writer
+"['technical', 'creative']",graduate,DTP Operator
+"['healthcare', 'mechanical']",10th pass,Web Developer
+"['science', 'sales']",12th pass,Tally Accountant
+"['science', 'analytics', 'healthcare']",graduate,Photographer Assistant
+"['coding', 'patience']",10th pass,Online Tutor
+"['design', 'coding']",graduate,Retail Sales Associate
+"['hygiene', 'teaching', 'mechanical']",10th pass,Delivery Executive
+"['sales', 'communication', 'teaching']",10th pass,Telecaller
+"['marketing', 'coding']",graduate,Tour Guide
+"['science', 'patience']",12th pass,Beautician
+"['finance', 'healthcare', 'communication', 'patience']",10th pass,Photographer Assistant
+"['technical', 'healthcare', 'design', 'communication']",graduate,Telecaller
+"['hygiene', 'marketing']",graduate,Agricultural Field Assistant
+"['finance', 'sales', 'coding']",graduate,Network Administrator
+"['patience', 'outdoor work', 'hygiene', 'teaching']",10th pass,Video Editor
+"['writing', 'sales', 'teaching', 'analytics']",graduate,Tally Accountant
+"['finance', 'hygiene', 'sales', 'outdoor work']",graduate,Tally Accountant
+"['healthcare', 'hygiene', 'outdoor work']",10th pass,Front Office Executive
+"['analytics', 'healthcare', 'mechanical', 'science']",10th pass,Primary School Teacher
+"['technical', 'science', 'outdoor work', 'mechanical']",12th pass,Retail Sales Associate
+"['mechanical', 'communication', 'writing', 'science']",12th pass,Police Constable
+"['marketing', 'communication']",graduate,Online Course Instructor
+"['outdoor work', 'science', 'technical', 'marketing']",10th pass,Front Office Executive
+"['teaching', 'finance']",graduate,Data Analyst
+"['marketing', 'finance', 'technical', 'healthcare']",graduate,Technical Support Specialist
+"['writing', 'healthcare', 'communication']",graduate,Data Analyst
+"['writing', 'analytics', 'outdoor work']",10th pass,DevOps Associate
+"['sales', 'patience', 'finance']",12th pass,Social Media Manager
+"['teaching', 'analytics']",12th pass,E-commerce Executive
+"['teaching', 'patience']",10th pass,Computer Operator
+"['patience', 'marketing', 'finance', 'hygiene']",12th pass,Tailor
+"['outdoor work', 'technical', 'science']",graduate,Agricultural Field Assistant
+"['sales', 'mechanical']",graduate,Social Media Manager
+"['coding', 'finance']",10th pass,Auto Mechanic
+"['technical', 'writing']",12th pass,Front Office Executive
+"['writing', 'communication']",12th pass,Network Administrator
+"['hygiene', 'creative', 'healthcare']",10th pass,Electrician Apprentice
+"['communication', 'teaching', 'coding', 'marketing']",graduate,Solar Panel Installer
+"['hygiene', 'design', 'analytics']",10th pass,Tally Accountant
+"['hygiene', 'technical', 'outdoor work', 'design']",10th pass,Childcare Worker
+"['creative', 'marketing', 'sales', 'writing']",graduate,Retail Sales Associate
+"['healthcare', 'technical', 'mechanical']",graduate,Network Administrator
+"['mechanical', 'healthcare']",12th pass,Graphic Designer
+"['teaching', 'mechanical', 'communication']",12th pass,Delivery Executive
+"['design', 'hygiene', 'patience']",12th pass,Web Developer
+"['creative', 'mechanical', 'finance', 'communication']",10th pass,Retail Sales Associate
+"['coding', 'communication', 'mechanical']",graduate,Beautician
+"['outdoor work', 'marketing']",10th pass,SEO Analyst
+"['science', 'writing']",12th pass,Police Constable
+"['technical', 'hygiene']",10th pass,Childcare Worker
+"['teaching', 'healthcare', 'outdoor work']",12th pass,Retail Sales Associate
+"['creative', 'finance', 'marketing']",graduate,Front Office Executive
+"['patience', 'finance', 'teaching', 'creative']",graduate,Security Guard
+"['teaching', 'sales', 'writing', 'communication']",12th pass,Photographer Assistant
+"['patience', 'mechanical']",10th pass,ANM Nurse
+"['hygiene', 'outdoor work', 'healthcare']",10th pass,ANM Nurse
+"['outdoor work', 'analytics', 'sales', 'creative']",10th pass,Network Administrator
+"['sales', 'writing']",graduate,UI/UX Designer
+"['sales', 'communication']",12th pass,Agricultural Field Assistant
+"['outdoor work', 'hygiene']",graduate,SEO Analyst
+"['finance', 'design']",10th pass,Nursing Assistant
+"['writing', 'patience', 'design', 'healthcare']",graduate,Tally Accountant
+"['analytics', 'communication', 'teaching']",graduate,Bakery Assistant
+"['design', 'teaching', 'science', 'healthcare']",graduate,Tally Accountant
+"['mechanical', 'healthcare', 'marketing', 'science']",12th pass,Machine Learning Intern
+"['hygiene', 'teaching', 'creative', 'science']",graduate,Childcare Worker
+"['creative', 'coding', 'finance']",12th pass,Security Guard
+"['design', 'mechanical']",10th pass,E-commerce Executive
+"['coding', 'outdoor work']",12th pass,Content Writer
+"['coding', 'design']",graduate,Web Developer
+"['science', 'marketing', 'patience', 'hygiene']",graduate,Childcare Worker
+"['finance', 'hygiene']",graduate,Tailor
+"['finance', 'communication', 'creative']",graduate,Lab Assistant
+"['marketing', 'healthcare', 'patience']",12th pass,Technical Support Specialist
+"['mechanical', 'hygiene', 'communication']",graduate,Primary School Teacher
+"['teaching', 'mechanical', 'communication', 'creative']",10th pass,Content Writer
+"['science', 'coding', 'communication']",10th pass,SEO Analyst
+"['teaching', 'creative', 'healthcare']",12th pass,Network Administrator
+"['science', 'creative', 'outdoor work']",graduate,Network Administrator
+"['finance', 'patience']",10th pass,Retail Sales Associate
+"['creative', 'communication', 'sales']",graduate,Tour Guide
+"['writing', 'creative']",graduate,Social Media Manager
+"['outdoor work', 'marketing', 'healthcare']",graduate,E-commerce Executive
+"['outdoor work', 'design', 'marketing']",10th pass,Online Course Instructor
+"['hygiene', 'mechanical', 'design']",graduate,Python Programmer
+"['sales', 'marketing', 'communication', 'finance']",graduate,Graphic Designer
+"['marketing', 'hygiene', 'technical']",12th pass,SEO Analyst
+"['communication', 'teaching']",12th pass,E-commerce Executive
+"['coding', 'outdoor work', 'mechanical']",10th pass,Online Tutor
+"['creative', 'design', 'patience']",graduate,Bakery Assistant
+"['marketing', 'hygiene', 'creative']",10th pass,Online Course Instructor
+"['sales', 'communication', 'design', 'finance']",12th pass,Library Assistant
+"['design', 'patience', 'writing', 'science']",graduate,Beautician
+"['writing', 'patience', 'hygiene']",12th pass,Electrician Apprentice
+"['technical', 'coding', 'communication']",12th pass,SEO Analyst
+"['coding', 'technical', 'communication']",graduate,E-commerce Executive
+"['design', 'hygiene', 'communication']",12th pass,Content Writer
+"['healthcare', 'technical', 'teaching', 'design']",10th pass,Tailor
+"['coding', 'science', 'technical']",12th pass,Customer Support Executive
+"['outdoor work', 'design']",10th pass,Cloud Support Associate
+"['patience', 'coding', 'design']",10th pass,Hotel Receptionist
+"['design', 'writing']",12th pass,SEO Analyst
+"['creative', 'finance']",12th pass,Primary School Teacher
+"['sales', 'patience']",12th pass,DevOps Associate
+"['analytics', 'coding', 'teaching']",graduate,Primary School Teacher
+"['communication', 'coding', 'hygiene']",graduate,Blog Writer
+"['marketing', 'creative']",graduate,Electrician Apprentice
+"['finance', 'outdoor work', 'creative']",10th pass,Auto Mechanic
+"['design', 'analytics', 'hygiene', 'technical']",12th pass,Telecaller
+"['teaching', 'sales', 'technical', 'design']",graduate,Cybersecurity Assistant
+"['communication', 'technical', 'analytics', 'teaching']",12th pass,Data Analyst
+"['coding', 'marketing', 'communication']",12th pass,Tailor
+"['mechanical', 'marketing']",10th pass,Content Writer
+"['analytics', 'teaching', 'patience', 'healthcare']",12th pass,Nursing Assistant
+"['mechanical', 'coding', 'patience', 'science']",12th pass,Primary School Teacher
+"['analytics', 'outdoor work']",graduate,Nursing Assistant
+"['analytics', 'teaching', 'technical', 'science']",10th pass,Hotel Receptionist
+"['design', 'writing', 'finance', 'healthcare']",12th pass,Network Administrator
+"['patience', 'mechanical', 'finance', 'science']",10th pass,Library Assistant
+"['hygiene', 'writing']",12th pass,Beautician
+"['writing', 'sales', 'design', 'communication']",12th pass,Tailor
+"['healthcare', 'mechanical']",graduate,Agricultural Field Assistant
+"['teaching', 'technical', 'creative']",graduate,Agricultural Field Assistant
+"['creative', 'coding']",12th pass,Content Writer
+"['science', 'communication']",12th pass,Customer Support Executive
+"['finance', 'analytics', 'mechanical']",graduate,Computer Operator
+"['coding', 'writing']",graduate,E-commerce Executive
+"['communication', 'hygiene', 'analytics', 'mechanical']",graduate,Data Entry Operator
+"['patience', 'marketing']",12th pass,Machine Learning Intern
+"['science', 'design', 'hygiene']",12th pass,Photographer Assistant
+"['coding', 'science']",10th pass,Primary School Teacher
+"['technical', 'outdoor work']",graduate,Cybersecurity Assistant
+"['writing', 'mechanical', 'outdoor work', 'patience']",10th pass,Digital Marketer
+"['healthcare', 'technical']",12th pass,Online Tutor
+"['sales', 'communication']",12th pass,E-commerce Executive
+"['marketing', 'teaching', 'patience']",graduate,Customer Support Executive
+"['patience', 'teaching']",12th pass,Tour Guide
+"['mechanical', 'outdoor work', 'sales']",10th pass,Tailor
+"['creative', 'design']",12th pass,Computer Operator
+"['coding', 'science', 'design']",12th pass,Agricultural Field Assistant
+"['finance', 'science', 'healthcare']",12th pass,Data Analyst
+"['sales', 'technical']",graduate,UI/UX Designer
+"['finance', 'teaching', 'outdoor work', 'writing']",10th pass,Python Programmer
+"['hygiene', 'creative', 'teaching', 'design']",10th pass,Solar Panel Installer
+"['healthcare', 'finance', 'science']",graduate,Mobile Repair Technician
+"['sales', 'design', 'coding']",graduate,Beautician
+"['creative', 'outdoor work']",12th pass,Telecaller
+"['sales', 'teaching', 'healthcare', 'science']",graduate,Telecaller
+"['creative', 'patience']",12th pass,Delivery Executive
+"['finance', 'mechanical', 'patience', 'outdoor work']",10th pass,Content Writer
+"['sales', 'writing', 'teaching', 'mechanical']",graduate,Social Media Manager
+"['sales', 'communication']",graduate,Photographer Assistant
+"['mechanical', 'analytics']",graduate,Technical Support Specialist
+"['communication', 'outdoor work', 'coding', 'design']",graduate,Network Administrator
+"['healthcare', 'science', 'communication']",10th pass,Tailor
+"['mechanical', 'marketing']",10th pass,Childcare Worker
+"['outdoor work', 'patience']",12th pass,Social Media Manager
+"['healthcare', 'hygiene']",12th pass,ANM Nurse
+"['marketing', 'outdoor work']",10th pass,Video Editor
+"['communication', 'patience']",10th pass,Python Programmer
+"['hygiene', 'creative', 'patience']",12th pass,Childcare Worker
+"['finance', 'communication']",graduate,Data Entry Operator
+"['science', 'sales', 'creative', 'healthcare']",10th pass,Beautician
+"['marketing', 'outdoor work', 'sales', 'creative']",12th pass,Graphic Designer
+"['finance', 'creative', 'coding', 'outdoor work']",12th pass,Web Developer
+"['marketing', 'hygiene', 'patience', 'finance']",graduate,Content Writer
+"['healthcare', 'coding', 'analytics', 'mechanical']",10th pass,Mobile App Developer
+"['communication', 'creative']",10th pass,Data Entry Operator
+"['writing', 'analytics']",12th pass,Police Constable
+"['technical', 'healthcare']",10th pass,Mobile App Developer
+"['hygiene', 'mechanical', 'writing']",graduate,Web Developer
+"['analytics', 'patience', 'marketing', 'coding']",12th pass,Computer Operator
+"['outdoor work', 'design', 'finance', 'communication']",12th pass,Bakery Assistant
+"['design', 'writing', 'marketing']",10th pass,Cloud Support Associate
+"['analytics', 'patience', 'hygiene']",graduate,ANM Nurse
+"['hygiene', 'technical', 'coding', 'outdoor work']",graduate,DevOps Associate
+"['coding', 'patience', 'science']",10th pass,Computer Operator
+"['outdoor work', 'writing', 'design', 'creative']",10th pass,Mobile App Developer
+"['healthcare', 'creative', 'communication', 'mechanical']",10th pass,Warehouse Operator
+"['marketing', 'teaching']",12th pass,Video Editor
+"['communication', 'outdoor work']",12th pass,Solar Panel Installer
+"['writing', 'creative', 'sales']",12th pass,Police Constable
+"['writing', 'communication']",10th pass,Childcare Worker
+"['communication', 'analytics', 'mechanical', 'creative']",12th pass,Cybersecurity Assistant
+"['sales', 'creative', 'patience', 'marketing']",10th pass,Digital Marketer
+"['technical', 'marketing', 'healthcare', 'writing']",10th pass,Beautician
+"['technical', 'writing']",graduate,Online Course Instructor
+"['hygiene', 'creative', 'healthcare']",graduate,Library Assistant
+"['technical', 'sales', 'healthcare', 'mechanical']",graduate,Content Writer
+"['creative', 'healthcare']",12th pass,UI/UX Designer
+"['healthcare', 'technical', 'analytics']",10th pass,Auto Mechanic
+"['technical', 'creative', 'communication']",graduate,Mobile Repair Technician
+"['mechanical', 'technical', 'analytics']",10th pass,Cybersecurity Assistant
+"['marketing', 'coding', 'healthcare', 'sales']",10th pass,Police Constable
+"['healthcare', 'creative', 'mechanical']",10th pass,Mobile App Developer
+"['analytics', 'sales', 'design', 'science']",10th pass,Lab Assistant
+"['marketing', 'hygiene', 'creative', 'teaching']",graduate,Network Administrator
+"['healthcare', 'writing']",graduate,Childcare Worker
+"['communication', 'science', 'writing', 'patience']",graduate,Cloud Support Associate
+"['analytics', 'coding', 'design']",12th pass,Digital Marketer
+"['creative', 'design']",10th pass,Cybersecurity Assistant
+"['hygiene', 'finance', 'sales']",graduate,Childcare Worker
+"['patience', 'outdoor work']",10th pass,Solar Panel Installer
+"['science', 'sales', 'hygiene']",graduate,Front Office Executive
+"['hygiene', 'analytics', 'outdoor work']",12th pass,UI/UX Designer
+"['hygiene', 'finance', 'healthcare']",12th pass,SEO Analyst
+"['creative', 'finance']",graduate,Retail Sales Associate
+"['outdoor work', 'marketing']",graduate,Cloud Support Associate
+"['writing', 'outdoor work', 'analytics', 'marketing']",12th pass,Web Developer
+"['technical', 'analytics']",graduate,DevOps Associate
+"['writing', 'sales']",graduate,Retail Sales Associate
+"['analytics', 'marketing', 'sales']",graduate,Primary School Teacher
+"['teaching', 'healthcare', 'analytics']",10th pass,Social Media Manager
+"['writing', 'patience']",10th pass,Childcare Worker
+"['analytics', 'patience']",10th pass,Warehouse Operator
+"['finance', 'outdoor work', 'marketing']",graduate,DevOps Associate
+"['mechanical', 'outdoor work', 'healthcare', 'finance']",graduate,Technical Support Specialist
+"['healthcare', 'design', 'outdoor work']",10th pass,Tailor
+"['science', 'finance']",graduate,Lab Assistant
+"['technical', 'healthcare']",12th pass,SEO Analyst
+"['teaching', 'hygiene']",10th pass,Library Assistant
+"['sales', 'coding', 'writing', 'marketing']",10th pass,DTP Operator
+"['hygiene', 'patience']",12th pass,Cybersecurity Assistant
+"['technical', 'writing', 'outdoor work', 'hygiene']",10th pass,Mobile App Developer
+"['marketing', 'technical', 'teaching', 'healthcare']",12th pass,Tally Accountant
+"['coding', 'analytics']",graduate,Solar Panel Installer
+"['design', 'coding', 'science', 'technical']",12th pass,Hotel Receptionist
+"['science', 'communication']",graduate,Warehouse Operator
+"['analytics', 'teaching', 'marketing']",12th pass,SEO Analyst
+"['patience', 'science', 'finance']",10th pass,UI/UX Designer
+"['teaching', 'patience', 'creative', 'technical']",graduate,Python Programmer
+"['science', 'marketing', 'teaching', 'mechanical']",graduate,UI/UX Designer
+"['healthcare', 'patience', 'finance']",12th pass,Python Programmer
+"['outdoor work', 'design']",10th pass,Customer Support Executive
+"['sales', 'outdoor work', 'science']",12th pass,Mobile App Developer
+"['analytics', 'creative']",10th pass,Cloud Support Associate
+"['science', 'marketing', 'patience']",graduate,Mobile Repair Technician
+"['finance', 'teaching']",graduate,Childcare Worker
+"['design', 'sales']",12th pass,Blog Writer
+"['design', 'healthcare', 'writing', 'communication']",graduate,Mobile Repair Technician
+"['creative', 'patience']",graduate,Nursing Assistant
+"['communication', 'patience']",10th pass,Social Media Manager
+"['design', 'sales', 'communication']",10th pass,Solar Panel Installer
+"['writing', 'outdoor work', 'hygiene']",graduate,Mobile Repair Technician
+"['coding', 'sales', 'science']",10th pass,Customer Support Executive
+"['sales', 'science']",12th pass,Solar Panel Installer
+"['analytics', 'coding']",10th pass,Customer Support Executive
+"['outdoor work', 'analytics', 'creative', 'coding']",10th pass,Warehouse Operator
+"['writing', 'healthcare']",10th pass,Data Analyst
+"['writing', 'healthcare']",graduate,Nursing Assistant
+"['patience', 'creative']",10th pass,Retail Sales Associate
+"['coding', 'healthcare', 'communication']",10th pass,Security Guard
+"['coding', 'mechanical']",12th pass,Python Programmer
+"['mechanical', 'finance', 'healthcare', 'creative']",graduate,DTP Operator
+"['hygiene', 'marketing', 'creative']",10th pass,Auto Mechanic
+"['technical', 'healthcare']",10th pass,Customer Support Executive
+"['sales', 'healthcare']",12th pass,Mobile Repair Technician
+"['patience', 'coding']",10th pass,Nursing Assistant
+"['outdoor work', 'creative', 'finance', 'teaching']",12th pass,ANM Nurse
+"['mechanical', 'analytics']",10th pass,Web Developer
+"['healthcare', 'science', 'mechanical']",graduate,Library Assistant
+"['mechanical', 'creative', 'design', 'healthcare']",graduate,Video Editor
+"['finance', 'marketing', 'creative', 'analytics']",10th pass,Telecaller
+"['healthcare', 'communication']",graduate,Tour Guide
+"['outdoor work', 'teaching', 'science', 'communication']",graduate,Data Entry Operator
+"['teaching', 'analytics', 'marketing']",graduate,Auto Mechanic
+"['marketing', 'communication']",10th pass,Cybersecurity Assistant
+"['creative', 'healthcare', 'mechanical', 'teaching']",12th pass,Technical Support Specialist
+"['teaching', 'marketing', 'science', 'analytics']",12th pass,Video Editor
+"['writing', 'creative']",10th pass,Cloud Support Associate
+"['design', 'patience', 'healthcare']",10th pass,Bakery Assistant
+"['healthcare', 'analytics']",graduate,Mobile Repair Technician
+"['hygiene', 'analytics', 'coding', 'mechanical']",graduate,Auto Mechanic
+"['mechanical', 'writing', 'analytics']",graduate,Python Programmer
+"['coding', 'sales', 'communication', 'patience']",graduate,Data Analyst
+"['mechanical', 'outdoor work', 'technical', 'teaching']",12th pass,Technical Support Specialist
+"['marketing', 'coding', 'communication', 'design']",graduate,Online Tutor
+"['healthcare', 'design', 'mechanical', 'patience']",graduate,Primary School Teacher
+"['hygiene', 'teaching']",12th pass,Primary School Teacher
+"['design', 'coding', 'science']",12th pass,Retail Sales Associate
+"['coding', 'marketing', 'creative']",10th pass,Content Writer
+"['teaching', 'patience', 'writing', 'hygiene']",10th pass,Retail Sales Associate
+"['design', 'science', 'coding']",10th pass,Social Media Manager
+"['technical', 'coding']",12th pass,Telecaller
+"['design', 'outdoor work', 'marketing', 'sales']",10th pass,Nursing Assistant
+"['healthcare', 'sales']",12th pass,Warehouse Operator
+"['technical', 'analytics', 'marketing', 'design']",10th pass,Online Course Instructor
+"['communication', 'hygiene', 'patience', 'marketing']",graduate,Python Programmer
+"['technical', 'writing', 'healthcare', 'outdoor work']",12th pass,Graphic Designer
+"['patience', 'writing', 'creative']",12th pass,Python Programmer
+"['communication', 'technical']",12th pass,Electrician Apprentice
+"['finance', 'mechanical', 'marketing', 'teaching']",12th pass,Web Developer
+"['communication', 'science', 'teaching', 'healthcare']",graduate,Nursing Assistant
+"['technical', 'science', 'design', 'communication']",graduate,Data Analyst
+"['analytics', 'finance']",graduate,UI/UX Designer
+"['science', 'design', 'finance', 'communication']",graduate,Auto Mechanic
+"['finance', 'outdoor work', 'science', 'mechanical']",graduate,Bakery Assistant
+"['creative', 'healthcare', 'teaching']",12th pass,Computer Operator
+"['mechanical', 'finance', 'science', 'design']",10th pass,Warehouse Operator
+"['creative', 'writing']",10th pass,Solar Panel Installer
+"['outdoor work', 'design']",graduate,Tour Guide
+"['coding', 'marketing', 'teaching', 'patience']",12th pass,Online Tutor
+"['healthcare', 'design']",10th pass,DevOps Associate
+"['coding', 'writing', 'technical', 'science']",graduate,Security Guard
+"['healthcare', 'science']",graduate,Mobile Repair Technician
+"['analytics', 'science', 'finance', 'creative']",10th pass,Machine Learning Intern
+"['hygiene', 'writing', 'marketing', 'technical']",12th pass,Computer Operator
+"['coding', 'hygiene', 'sales']",10th pass,Technical Support Specialist
+"['coding', 'communication', 'design', 'finance']",12th pass,Bakery Assistant
+"['marketing', 'healthcare', 'writing', 'outdoor work']",10th pass,Library Assistant
+"['patience', 'hygiene', 'creative']",10th pass,Beautician
+"['writing', 'hygiene', 'finance', 'coding']",10th pass,Photographer Assistant
+"['coding', 'science']",graduate,Cybersecurity Assistant
+"['science', 'sales', 'hygiene', 'mechanical']",12th pass,Retail Sales Associate
+"['creative', 'coding']",12th pass,Video Editor
+"['writing', 'technical', 'patience']",graduate,Technical Support Specialist
+"['finance', 'creative', 'science', 'patience']",graduate,Warehouse Operator
+"['marketing', 'communication']",10th pass,Tour Guide
+"['outdoor work', 'mechanical']",10th pass,Online Course Instructor
+"['hygiene', 'sales', 'analytics', 'science']",10th pass,Video Editor
+"['patience', 'coding', 'technical']",10th pass,Online Tutor
+"['communication', 'teaching', 'finance']",graduate,Online Tutor
+"['marketing', 'patience', 'communication']",graduate,Auto Mechanic
+"['outdoor work', 'coding']",10th pass,Digital Marketer
+"['writing', 'marketing']",graduate,Tour Guide
+"['mechanical', 'technical', 'patience', 'coding']",graduate,Content Writer
+"['sales', 'writing', 'coding', 'analytics']",12th pass,Machine Learning Intern
+"['teaching', 'writing', 'outdoor work']",graduate,Online Course Instructor
+"['technical', 'finance', 'mechanical']",10th pass,Delivery Executive
+"['mechanical', 'science', 'finance']",10th pass,DevOps Associate
+"['healthcare', 'patience']",graduate,UI/UX Designer
+"['teaching', 'communication', 'finance', 'marketing']",graduate,Hotel Receptionist
+"['finance', 'patience']",12th pass,Agricultural Field Assistant
+"['patience', 'hygiene', 'writing']",12th pass,Library Assistant
+"['science', 'patience', 'writing']",12th pass,Nursing Assistant
+"['communication', 'coding', 'hygiene']",10th pass,Lab Assistant
+"['mechanical', 'analytics', 'teaching']",graduate,Agricultural Field Assistant
+"['design', 'writing']",graduate,Data Analyst
+"['marketing', 'writing', 'finance', 'mechanical']",12th pass,Retail Sales Associate
+"['mechanical', 'patience', 'analytics', 'science']",12th pass,Blog Writer
+"['communication', 'mechanical']",12th pass,Childcare Worker
+"['sales', 'teaching']",12th pass,Retail Sales Associate
+"['design', 'science']",12th pass,Data Analyst
+"['finance', 'mechanical', 'analytics']",10th pass,Online Tutor
+"['technical', 'healthcare']",10th pass,Video Editor
+"['coding', 'writing', 'finance']",12th pass,Tour Guide
+"['teaching', 'finance', 'creative']",10th pass,Agricultural Field Assistant
+"['finance', 'communication']",12th pass,UI/UX Designer
+"['analytics', 'technical']",12th pass,Tally Accountant
+"['sales', 'marketing', 'writing', 'technical']",12th pass,Customer Support Executive
+"['teaching', 'outdoor work']",graduate,Auto Mechanic
+"['sales', 'outdoor work']",10th pass,E-commerce Executive
+"['creative', 'writing']",graduate,SEO Analyst
+"['design', 'teaching', 'finance', 'creative']",12th pass,E-commerce Executive
+"['hygiene', 'science', 'marketing', 'mechanical']",10th pass,Online Tutor
+"['communication', 'patience']",10th pass,Computer Operator
+"['outdoor work', 'analytics']",12th pass,UI/UX Designer
+"['outdoor work', 'hygiene']",10th pass,Warehouse Operator
+"['communication', 'science']",10th pass,Agricultural Field Assistant
+"['finance', 'communication', 'patience', 'design']",10th pass,Graphic Designer
+"['sales', 'hygiene', 'coding', 'outdoor work']",graduate,Solar Panel Installer
+"['marketing', 'healthcare']",graduate,Mobile App Developer
+"['hygiene', 'finance', 'design']",10th pass,Content Writer
+"['writing', 'mechanical', 'design', 'analytics']",graduate,Content Writer
+"['science', 'healthcare']",10th pass,Online Tutor
+"['finance', 'creative', 'analytics']",graduate,Telecaller
+"['teaching', 'technical', 'healthcare']",graduate,Cybersecurity Assistant
+"['healthcare', 'writing', 'analytics']",12th pass,Agricultural Field Assistant
+"['mechanical', 'analytics', 'design']",graduate,Lab Assistant
+"['technical', 'writing', 'sales', 'finance']",12th pass,Nursing Assistant
+"['hygiene', 'healthcare', 'science']",12th pass,Network Administrator
+"['communication', 'finance', 'science', 'writing']",10th pass,Primary School Teacher
+"['teaching', 'marketing', 'healthcare']",10th pass,Social Media Manager
+"['outdoor work', 'communication', 'teaching']",12th pass,DevOps Associate
+"['finance', 'creative', 'coding', 'teaching']",12th pass,Electrician Apprentice
+"['patience', 'mechanical']",graduate,DTP Operator
+"['writing', 'teaching', 'mechanical', 'analytics']",graduate,Police Constable
+"['communication', 'coding', 'creative', 'patience']",graduate,Tailor
+"['communication', 'marketing', 'analytics', 'healthcare']",graduate,Customer Support Executive
+"['finance', 'teaching']",graduate,Hotel Receptionist
+"['teaching', 'finance']",12th pass,Graphic Designer
+"['sales', 'mechanical', 'coding']",10th pass,Agricultural Field Assistant
+"['design', 'mechanical']",10th pass,Primary School Teacher
+"['sales', 'marketing', 'communication']",12th pass,E-commerce Executive
+"['outdoor work', 'sales', 'hygiene', 'science']",10th pass,Mobile Repair Technician
+"['coding', 'science', 'creative']",10th pass,Tour Guide
+"['communication', 'marketing']",10th pass,Online Tutor
+"['teaching', 'writing']",10th pass,Technical Support Specialist
+"['hygiene', 'creative', 'coding']",10th pass,Mobile Repair Technician
+"['technical', 'mechanical', 'finance', 'science']",graduate,Photographer Assistant
+"['mechanical', 'analytics', 'teaching', 'coding']",graduate,Library Assistant
+"['creative', 'sales']",graduate,Agricultural Field Assistant
+"['mechanical', 'teaching', 'coding', 'finance']",12th pass,Warehouse Operator
+"['outdoor work', 'design', 'teaching', 'analytics']",10th pass,Content Writer
+"['analytics', 'sales', 'communication']",10th pass,Computer Operator
+"['teaching', 'technical']",10th pass,Library Assistant
+"['writing', 'outdoor work', 'coding', 'technical']",graduate,Library Assistant
+"['marketing', 'analytics', 'science', 'outdoor work']",graduate,ANM Nurse
+"['outdoor work', 'teaching']",graduate,Telecaller
+"['analytics', 'writing']",12th pass,Nursing Assistant
+"['coding', 'healthcare']",12th pass,Mobile Repair Technician
+"['technical', 'patience', 'mechanical', 'writing']",12th pass,Childcare Worker
+"['hygiene', 'writing']",10th pass,Tally Accountant
+"['science', 'writing']",graduate,Content Writer
+"['creative', 'technical', 'communication', 'science']",12th pass,Mobile App Developer
+"['teaching', 'writing']",10th pass,Data Analyst
+"['sales', 'technical', 'design', 'hygiene']",graduate,Online Tutor
+"['coding', 'writing', 'sales']",10th pass,E-commerce Executive
+"['coding', 'outdoor work', 'communication']",graduate,Front Office Executive
+"['analytics', 'mechanical', 'writing', 'design']",graduate,Video Editor
+"['healthcare', 'analytics', 'finance', 'communication']",10th pass,Police Constable
+"['technical', 'finance']",12th pass,DevOps Associate
+"['science', 'outdoor work', 'analytics']",10th pass,SEO Analyst
+"['healthcare', 'design', 'analytics']",12th pass,Blog Writer
+"['hygiene', 'design', 'marketing']",graduate,Video Editor
+"['analytics', 'finance', 'technical', 'patience']",graduate,Digital Marketer
+"['mechanical', 'healthcare', 'sales', 'design']",graduate,Online Course Instructor
+"['mechanical', 'marketing', 'science', 'coding']",graduate,Hotel Receptionist
+"['mechanical', 'hygiene']",graduate,Online Tutor
+"['hygiene', 'writing']",12th pass,Graphic Designer
+"['marketing', 'teaching', 'finance']",10th pass,Content Writer
+"['science', 'healthcare']",12th pass,Tailor
+"['science', 'patience', 'analytics']",12th pass,Agricultural Field Assistant
+"['science', 'marketing', 'patience']",12th pass,Front Office Executive
+"['science', 'healthcare', 'marketing', 'teaching']",graduate,Mobile App Developer
+"['science', 'marketing', 'writing', 'hygiene']",12th pass,Technical Support Specialist
+"['science', 'finance']",12th pass,Delivery Executive
+"['technical', 'coding', 'creative', 'healthcare']",10th pass,Hotel Receptionist
+"['healthcare', 'outdoor work', 'finance', 'mechanical']",graduate,Lab Assistant
+"['sales', 'outdoor work', 'hygiene', 'teaching']",12th pass,Tally Accountant
+"['teaching', 'analytics', 'marketing']",10th pass,DevOps Associate
+"['marketing', 'science', 'coding']",12th pass,Security Guard
+"['science', 'mechanical', 'teaching']",12th pass,Data Analyst
+"['technical', 'analytics']",10th pass,Solar Panel Installer
+"['design', 'marketing', 'coding']",12th pass,Cybersecurity Assistant
+"['communication', 'mechanical', 'teaching', 'creative']",12th pass,Solar Panel Installer
+"['coding', 'teaching', 'healthcare']",12th pass,Tour Guide
+"['creative', 'hygiene', 'coding']",10th pass,Video Editor
+"['mechanical', 'coding', 'design']",12th pass,Bakery Assistant
+"['hygiene', 'communication', 'science']",10th pass,Tally Accountant
+"['marketing', 'writing']",12th pass,Warehouse Operator
+"['writing', 'design']",12th pass,Video Editor
+"['patience', 'finance']",10th pass,Hotel Receptionist
+"['healthcare', 'teaching', 'communication', 'marketing']",graduate,ANM Nurse
+"['sales', 'analytics', 'healthcare', 'marketing']",12th pass,Online Tutor
+"['analytics', 'coding', 'sales']",12th pass,Digital Marketer
+"['science', 'outdoor work', 'teaching', 'patience']",12th pass,SEO Analyst
+"['creative', 'coding']",10th pass,Customer Support Executive
+"['mechanical', 'design', 'communication', 'hygiene']",graduate,Hotel Receptionist
+"['finance', 'science', 'communication']",10th pass,UI/UX Designer
+"['design', 'communication', 'marketing', 'healthcare']",12th pass,Telecaller
+"['finance', 'sales', 'creative', 'writing']",12th pass,Solar Panel Installer
+"['design', 'finance']",12th pass,Hotel Receptionist
+"['writing', 'technical', 'mechanical', 'sales']",10th pass,Python Programmer
+"['marketing', 'outdoor work']",graduate,E-commerce Executive
+"['teaching', 'hygiene', 'mechanical', 'design']",12th pass,Web Developer
+"['marketing', 'analytics', 'finance', 'healthcare']",10th pass,Police Constable
+"['mechanical', 'creative', 'coding']",graduate,Cybersecurity Assistant
+"['mechanical', 'patience']",12th pass,Beautician
+"['writing', 'marketing', 'hygiene']",10th pass,Police Constable
+"['science', 'creative', 'teaching', 'design']",graduate,Photographer Assistant
+"['healthcare', 'science', 'sales']",12th pass,Technical Support Specialist
+"['creative', 'mechanical', 'analytics']",10th pass,Telecaller
+"['coding', 'healthcare', 'teaching']",12th pass,Bakery Assistant
+"['patience', 'marketing', 'analytics']",12th pass,Electrician Apprentice
+"['coding', 'technical']",graduate,Customer Support Executive
+"['patience', 'writing', 'finance', 'science']",graduate,Solar Panel Installer
+"['creative', 'patience', 'marketing', 'science']",graduate,Network Administrator
+"['technical', 'writing', 'design', 'coding']",10th pass,Primary School Teacher
+"['coding', 'patience']",10th pass,Online Course Instructor
+"['design', 'science', 'analytics', 'communication']",10th pass,E-commerce Executive
+"['sales', 'teaching']",12th pass,Cloud Support Associate
+"['creative', 'patience', 'mechanical']",10th pass,Video Editor
+"['outdoor work', 'design', 'creative']",graduate,Mobile Repair Technician
+"['coding', 'communication', 'technical', 'finance']",graduate,Primary School Teacher
+"['communication', 'technical', 'mechanical', 'analytics']",graduate,Video Editor
+"['patience', 'healthcare', 'sales']",graduate,Machine Learning Intern
+"['teaching', 'patience']",10th pass,Library Assistant
+"['sales', 'teaching', 'design', 'marketing']",graduate,ANM Nurse
+"['creative', 'communication', 'mechanical', 'design']",12th pass,Solar Panel Installer
+"['marketing', 'hygiene']",12th pass,Retail Sales Associate
+"['outdoor work', 'mechanical', 'communication', 'technical']",12th pass,Technical Support Specialist
+"['creative', 'sales']",graduate,Photographer Assistant
+"['sales', 'outdoor work']",12th pass,Data Analyst
+"['finance', 'mechanical']",graduate,Agricultural Field Assistant
+"['writing', 'communication', 'coding']",10th pass,E-commerce Executive
+"['analytics', 'mechanical']",12th pass,Childcare Worker
+"['outdoor work', 'sales']",12th pass,Electrician Apprentice
+"['communication', 'finance', 'technical']",12th pass,Python Programmer
+"['mechanical', 'outdoor work', 'communication']",12th pass,Content Writer
+"['analytics', 'coding']",10th pass,Telecaller
+"['science', 'hygiene', 'finance']",graduate,Solar Panel Installer
+"['finance', 'analytics', 'sales']",12th pass,Retail Sales Associate
+"['design', 'mechanical', 'outdoor work', 'writing']",10th pass,Lab Assistant
+"['outdoor work', 'patience', 'healthcare', 'analytics']",graduate,Telecaller
+"['creative', 'science', 'marketing']",12th pass,Online Tutor
+"['design', 'communication']",graduate,Retail Sales Associate
+"['mechanical', 'marketing', 'hygiene', 'analytics']",graduate,Digital Marketer
+"['analytics', 'writing', 'creative']",12th pass,Machine Learning Intern
+"['healthcare', 'outdoor work', 'mechanical', 'science']",12th pass,Lab Assistant
+"['finance', 'technical', 'teaching', 'coding']",graduate,Lab Assistant
+"['teaching', 'hygiene', 'finance', 'creative']",graduate,Tour Guide
+"['sales', 'finance', 'writing']",12th pass,Telecaller
+"['marketing', 'writing']",graduate,Primary School Teacher
+"['outdoor work', 'marketing', 'creative', 'finance']",graduate,Bakery Assistant
+"['patience', 'creative', 'mechanical', 'analytics']",10th pass,Digital Marketer
+"['mechanical', 'technical']",12th pass,Data Entry Operator
+"['design', 'patience']",graduate,Customer Support Executive
+"['marketing', 'technical', 'outdoor work']",10th pass,Data Entry Operator
+"['design', 'finance']",12th pass,DTP Operator
+"['outdoor work', 'healthcare']",graduate,Mobile Repair Technician
+"['marketing', 'analytics', 'science', 'healthcare']",10th pass,Solar Panel Installer
+"['sales', 'writing', 'patience', 'science']",12th pass,Solar Panel Installer
+"['sales', 'communication']",10th pass,Cloud Support Associate
+"['marketing', 'sales', 'analytics']",12th pass,DTP Operator
+"['communication', 'technical']",10th pass,E-commerce Executive
+"['creative', 'marketing', 'design', 'healthcare']",graduate,DevOps Associate
+"['outdoor work', 'creative', 'analytics', 'coding']",12th pass,Data Analyst
+"['sales', 'design', 'science', 'healthcare']",10th pass,Cloud Support Associate
+"['patience', 'mechanical']",graduate,Video Editor
+"['finance', 'coding']",graduate,UI/UX Designer
+"['hygiene', 'design']",graduate,DevOps Associate
+"['writing', 'technical', 'sales', 'healthcare']",10th pass,Auto Mechanic
+"['communication', 'teaching', 'writing', 'science']",10th pass,Blog Writer
+"['technical', 'healthcare', 'coding', 'finance']",graduate,Agricultural Field Assistant
+"['technical', 'teaching', 'mechanical']",10th pass,Agricultural Field Assistant
+"['outdoor work', 'creative', 'coding', 'design']",10th pass,Online Course Instructor
+"['technical', 'sales', 'finance', 'mechanical']",12th pass,DevOps Associate
+"['outdoor work', 'hygiene', 'mechanical']",graduate,Childcare Worker
+"['sales', 'healthcare', 'analytics', 'patience']",10th pass,Retail Sales Associate
+"['healthcare', 'technical', 'analytics', 'design']",graduate,Graphic Designer
+"['writing', 'patience', 'sales']",12th pass,Technical Support Specialist
+"['science', 'technical', 'coding', 'design']",12th pass,DevOps Associate
+"['creative', 'hygiene', 'coding']",12th pass,Python Programmer
+"['outdoor work', 'science', 'healthcare']",graduate,DTP Operator
+"['teaching', 'communication']",10th pass,Blog Writer
+"['technical', 'patience']",12th pass,Auto Mechanic
+"['technical', 'outdoor work', 'writing']",10th pass,Beautician
+"['technical', 'mechanical']",10th pass,Social Media Manager
+"['mechanical', 'patience']",10th pass,Delivery Executive
+"['creative', 'analytics']",graduate,Lab Assistant
+"['technical', 'finance', 'coding', 'marketing']",12th pass,Blog Writer
+"['finance', 'healthcare']",12th pass,Tour Guide
+"['outdoor work', 'creative', 'hygiene', 'marketing']",12th pass,SEO Analyst
+"['finance', 'teaching']",10th pass,Online Course Instructor
+"['patience', 'technical', 'mechanical', 'hygiene']",10th pass,Online Course Instructor
+"['analytics', 'science']",graduate,Delivery Executive
+"['sales', 'design', 'teaching']",12th pass,Data Entry Operator
+"['teaching', 'science', 'analytics']",10th pass,Lab Assistant
+"['analytics', 'creative', 'hygiene', 'science']",graduate,Online Tutor
+"['writing', 'sales', 'creative']",graduate,Agricultural Field Assistant
+"['healthcare', 'science', 'technical', 'marketing']",graduate,Telecaller
+"['coding', 'science', 'design']",12th pass,Police Constable
+"['mechanical', 'analytics', 'healthcare', 'coding']",12th pass,Customer Support Executive
+"['finance', 'analytics']",graduate,Machine Learning Intern
+"['teaching', 'marketing']",10th pass,Telecaller
+"['writing', 'design', 'marketing', 'mechanical']",graduate,Warehouse Operator
+"['outdoor work', 'finance', 'coding']",10th pass,Web Developer
+"['hygiene', 'marketing', 'mechanical']",10th pass,Solar Panel Installer
+"['analytics', 'hygiene', 'patience']",graduate,Security Guard
+"['technical', 'outdoor work', 'creative']",12th pass,Police Constable
+"['technical', 'mechanical', 'science']",12th pass,Web Developer
+"['mechanical', 'patience', 'finance', 'creative']",10th pass,Online Tutor
+"['writing', 'patience', 'technical']",10th pass,Auto Mechanic
+"['finance', 'writing', 'sales', 'analytics']",10th pass,Graphic Designer
+"['science', 'outdoor work']",10th pass,Lab Assistant
+"['mechanical', 'coding']",graduate,Computer Operator
+"['healthcare', 'coding', 'outdoor work', 'design']",12th pass,Solar Panel Installer
+"['technical', 'mechanical', 'communication']",12th pass,Customer Support Executive
+"['outdoor work', 'creative', 'technical']",10th pass,Hotel Receptionist
+"['marketing', 'writing', 'analytics']",graduate,Cybersecurity Assistant
+"['patience', 'outdoor work', 'marketing', 'mechanical']",12th pass,DevOps Associate
+"['finance', 'sales', 'technical', 'outdoor work']",10th pass,Graphic Designer
+"['patience', 'outdoor work', 'technical', 'writing']",10th pass,Blog Writer
+"['marketing', 'writing']",10th pass,Electrician Apprentice
+"['writing', 'sales', 'coding', 'healthcare']",graduate,Auto Mechanic
+"['outdoor work', 'creative', 'technical']",10th pass,Agricultural Field Assistant
+"['healthcare', 'design', 'writing', 'science']",graduate,Lab Assistant
+"['technical', 'patience', 'sales']",12th pass,Mobile App Developer
+"['creative', 'outdoor work', 'mechanical', 'science']",10th pass,Lab Assistant
+"['writing', 'communication', 'sales', 'coding']",graduate,Delivery Executive
+"['analytics', 'creative', 'coding']",12th pass,Content Writer
+"['analytics', 'science', 'hygiene', 'creative']",graduate,Lab Assistant
+"['patience', 'healthcare', 'teaching']",graduate,Hotel Receptionist
+"['patience', 'science', 'communication']",10th pass,Content Writer
+"['communication', 'sales']",12th pass,Mobile Repair Technician
+"['communication', 'teaching', 'healthcare', 'finance']",10th pass,Digital Marketer
+"['patience', 'teaching', 'writing']",graduate,Python Programmer
+"['finance', 'coding', 'hygiene', 'design']",12th pass,Bakery Assistant
+"['teaching', 'finance', 'hygiene']",10th pass,Lab Assistant
+"['finance', 'mechanical']",10th pass,Tailor
+"['teaching', 'coding']",12th pass,Data Analyst
+"['design', 'analytics', 'hygiene', 'technical']",10th pass,Technical Support Specialist
+"['technical', 'patience', 'marketing', 'teaching']",12th pass,DevOps Associate
+"['healthcare', 'analytics', 'technical', 'writing']",12th pass,DTP Operator
+"['teaching', 'patience', 'sales', 'analytics']",12th pass,ANM Nurse
+"['patience', 'technical']",10th pass,Content Writer
+"['mechanical', 'coding']",graduate,Library Assistant
+"['analytics', 'coding']",graduate,Mobile App Developer
+"['healthcare', 'science']",graduate,Warehouse Operator
+"['hygiene', 'writing', 'science', 'communication']",graduate,Lab Assistant
+"['patience', 'mechanical', 'analytics']",10th pass,Security Guard
+"['analytics', 'design', 'teaching', 'hygiene']",10th pass,Telecaller
+"['design', 'marketing', 'sales', 'technical']",10th pass,Childcare Worker
+"['technical', 'teaching']",10th pass,Machine Learning Intern
+"['hygiene', 'mechanical', 'writing']",12th pass,Childcare Worker
+"['communication', 'writing', 'mechanical', 'design']",12th pass,Online Course Instructor
+"['sales', 'outdoor work', 'teaching', 'healthcare']",graduate,Video Editor
+"['teaching', 'mechanical', 'creative', 'outdoor work']",10th pass,Lab Assistant
+"['mechanical', 'patience', 'healthcare', 'outdoor work']",graduate,Blog Writer
+"['writing', 'creative', 'science', 'teaching']",10th pass,Warehouse Operator
+"['teaching', 'coding', 'marketing']",graduate,Content Writer
+"['teaching', 'coding']",graduate,Security Guard
+"['teaching', 'coding']",10th pass,Mobile Repair Technician
+"['sales', 'creative', 'science']",10th pass,Python Programmer
+"['patience', 'coding', 'finance']",10th pass,Social Media Manager
+"['outdoor work', 'patience', 'mechanical', 'design']",graduate,SEO Analyst
+"['creative', 'hygiene', 'coding']",12th pass,Telecaller
+"['teaching', 'marketing', 'outdoor work', 'healthcare']",graduate,Data Entry Operator
+"['science', 'writing', 'marketing', 'finance']",12th pass,Cybersecurity Assistant
+"['sales', 'coding', 'technical']",12th pass,Customer Support Executive
+"['patience', 'mechanical', 'coding', 'healthcare']",graduate,Computer Operator
+"['teaching', 'healthcare']",graduate,UI/UX Designer
+"['technical', 'creative', 'healthcare']",12th pass,Web Developer
+"['writing', 'sales']",10th pass,Web Developer
+"['communication', 'writing', 'creative', 'patience']",12th pass,Beautician
+"['finance', 'hygiene', 'science', 'analytics']",12th pass,Web Developer
+"['outdoor work', 'teaching', 'hygiene']",graduate,Digital Marketer
+"['teaching', 'science', 'communication', 'patience']",graduate,Computer Operator
+"['outdoor work', 'science']",10th pass,Childcare Worker
+"['communication', 'teaching', 'patience', 'mechanical']",graduate,Delivery Executive
+"['science', 'marketing', 'writing']",12th pass,Beautician
+"['creative', 'coding', 'mechanical']",10th pass,ANM Nurse
+"['writing', 'science', 'creative', 'analytics']",12th pass,Front Office Executive
+"['creative', 'finance', 'outdoor work', 'mechanical']",10th pass,DevOps Associate
+"['technical', 'communication', 'sales', 'finance']",10th pass,Tally Accountant
+"['outdoor work', 'coding', 'technical', 'design']",graduate,Technical Support Specialist
+"['teaching', 'writing', 'creative']",10th pass,Content Writer
+"['patience', 'mechanical']",12th pass,SEO Analyst
+"['finance', 'outdoor work', 'creative']",10th pass,Front Office Executive
+"['analytics', 'creative', 'communication', 'design']",graduate,Data Analyst
+"['teaching', 'marketing', 'design']",12th pass,Web Developer
+"['technical', 'writing', 'hygiene']",10th pass,Data Entry Operator
+"['coding', 'communication', 'technical']",10th pass,Mobile App Developer
+"['communication', 'outdoor work', 'marketing']",graduate,Mobile App Developer
+"['technical', 'design', 'communication']",12th pass,Online Tutor
+"['marketing', 'communication', 'teaching']",12th pass,SEO Analyst
+"['coding', 'hygiene', 'patience', 'writing']",graduate,Tailor
+"['marketing', 'creative', 'teaching']",10th pass,Warehouse Operator
+"['coding', 'writing', 'science']",10th pass,UI/UX Designer
+"['coding', 'writing']",12th pass,Childcare Worker
+"['healthcare', 'marketing', 'coding']",12th pass,Data Analyst
+"['technical', 'science', 'mechanical', 'marketing']",10th pass,Computer Operator
+"['science', 'coding', 'marketing', 'analytics']",12th pass,Hotel Receptionist
+"['teaching', 'hygiene']",graduate,Tour Guide
+"['coding', 'teaching', 'sales']",10th pass,Online Course Instructor
+"['teaching', 'technical']",graduate,Lab Assistant
+"['healthcare', 'design', 'mechanical', 'technical']",12th pass,Python Programmer
+"['marketing', 'healthcare', 'sales']",12th pass,Tour Guide
+"['teaching', 'patience']",10th pass,Tour Guide
+"['patience', 'writing', 'mechanical']",graduate,Social Media Manager
+"['writing', 'marketing', 'coding', 'creative']",10th pass,Auto Mechanic
+"['mechanical', 'marketing', 'outdoor work', 'healthcare']",graduate,Beautician
+"['healthcare', 'mechanical', 'outdoor work', 'teaching']",12th pass,Web Developer
+"['finance', 'science', 'mechanical']",10th pass,Primary School Teacher
+"['science', 'healthcare', 'finance', 'marketing']",12th pass,Network Administrator
+"['coding', 'marketing', 'outdoor work']",10th pass,Video Editor
+"['outdoor work', 'healthcare', 'teaching']",10th pass,Primary School Teacher
+"['writing', 'communication']",graduate,Cloud Support Associate
+"['analytics', 'mechanical', 'technical', 'finance']",12th pass,Mobile App Developer
+"['teaching', 'communication', 'patience', 'writing']",graduate,Telecaller
+"['design', 'hygiene', 'coding', 'writing']",12th pass,Warehouse Operator
+"['creative', 'communication', 'finance']",12th pass,Tailor
+"['finance', 'marketing']",graduate,Solar Panel Installer
+"['mechanical', 'healthcare']",12th pass,Childcare Worker
+"['science', 'finance', 'patience', 'writing']",10th pass,Hotel Receptionist
+"['marketing', 'healthcare', 'writing', 'sales']",10th pass,Warehouse Operator
+"['analytics', 'communication', 'marketing', 'finance']",12th pass,Security Guard
+"['teaching', 'finance', 'outdoor work', 'sales']",graduate,Beautician
+"['analytics', 'writing', 'outdoor work']",graduate,UI/UX Designer
+"['mechanical', 'hygiene', 'sales']",10th pass,Solar Panel Installer
+"['creative', 'marketing']",graduate,Agricultural Field Assistant
+"['healthcare', 'hygiene']",12th pass,Security Guard
+"['writing', 'marketing', 'design']",10th pass,Childcare Worker
+"['analytics', 'outdoor work', 'science']",10th pass,Content Writer
+"['sales', 'design']",10th pass,Delivery Executive
+"['coding', 'teaching', 'sales', 'analytics']",12th pass,Auto Mechanic
+"['analytics', 'finance', 'marketing', 'coding']",12th pass,Hotel Receptionist
+"['outdoor work', 'coding', 'healthcare', 'patience']",10th pass,Mobile Repair Technician
+"['healthcare', 'teaching']",10th pass,Online Tutor
+"['design', 'healthcare']",graduate,Bakery Assistant
+"['mechanical', 'coding', 'technical', 'creative']",10th pass,Retail Sales Associate
+"['mechanical', 'teaching']",10th pass,Auto Mechanic
+"['patience', 'science', 'mechanical']",10th pass,Cloud Support Associate
+"['finance', 'outdoor work']",12th pass,Police Constable
+"['finance', 'design']",10th pass,E-commerce Executive
+"['marketing', 'outdoor work']",10th pass,Tailor
+"['finance', 'technical']",12th pass,Data Entry Operator
+"['patience', 'marketing', 'design']",graduate,Hotel Receptionist
+"['communication', 'writing', 'design']",10th pass,Machine Learning Intern
+"['communication', 'technical']",12th pass,Lab Assistant
+"['analytics', 'science', 'communication', 'teaching']",10th pass,Solar Panel Installer
+"['finance', 'patience', 'science', 'mechanical']",12th pass,Technical Support Specialist
+"['design', 'coding']",10th pass,Library Assistant
+"['technical', 'patience', 'marketing']",10th pass,Cybersecurity Assistant
+"['patience', 'outdoor work', 'technical', 'mechanical']",graduate,Telecaller
+"['communication', 'mechanical', 'teaching']",graduate,Security Guard
+"['mechanical', 'technical', 'coding', 'finance']",10th pass,Machine Learning Intern
+"['patience', 'outdoor work']",graduate,Data Entry Operator
+"['communication', 'mechanical', 'writing']",graduate,Photographer Assistant
+"['writing', 'finance']",graduate,Childcare Worker
+"['analytics', 'mechanical', 'creative', 'science']",12th pass,Front Office Executive
+"['science', 'design', 'creative']",12th pass,Nursing Assistant
+"['finance', 'creative', 'marketing', 'science']",graduate,ANM Nurse
+"['teaching', 'science', 'finance']",10th pass,Video Editor
+"['teaching', 'analytics', 'design', 'hygiene']",12th pass,ANM Nurse
+"['sales', 'finance', 'patience']",12th pass,E-commerce Executive
+"['technical', 'patience']",12th pass,Web Developer
+"['communication', 'mechanical', 'healthcare']",graduate,Online Tutor
+"['science', 'creative']",10th pass,Tour Guide
+"['patience', 'science', 'design']",10th pass,Network Administrator
+"['science', 'writing']",12th pass,Web Developer
+"['technical', 'coding', 'sales', 'creative']",graduate,Auto Mechanic
+"['mechanical', 'design']",10th pass,ANM Nurse
+"['marketing', 'writing', 'design']",graduate,Warehouse Operator
+"['coding', 'hygiene', 'technical', 'analytics']",12th pass,Customer Support Executive
+"['science', 'coding']",12th pass,Customer Support Executive
+"['outdoor work', 'creative']",10th pass,Warehouse Operator
+"['outdoor work', 'writing']",10th pass,Cloud Support Associate
+"['sales', 'teaching', 'outdoor work']",12th pass,Retail Sales Associate
+"['sales', 'technical']",12th pass,Childcare Worker
+"['technical', 'creative', 'marketing', 'patience']",12th pass,DevOps Associate
+"['creative', 'analytics']",10th pass,UI/UX Designer
+"['communication', 'outdoor work', 'mechanical', 'teaching']",12th pass,Primary School Teacher
+"['communication', 'sales', 'marketing', 'patience']",graduate,Front Office Executive
+"['science', 'patience', 'outdoor work', 'teaching']",12th pass,Cybersecurity Assistant
+"['science', 'communication', 'creative', 'mechanical']",graduate,Tour Guide
+"['coding', 'outdoor work']",graduate,DTP Operator
+"['patience', 'outdoor work', 'sales']",12th pass,Primary School Teacher
+"['communication', 'technical', 'teaching', 'writing']",graduate,Beautician
+"['finance', 'creative', 'patience']",graduate,Blog Writer
+"['analytics', 'finance', 'design', 'technical']",graduate,Cloud Support Associate
+"['design', 'marketing', 'writing', 'sales']",12th pass,Web Developer
+"['teaching', 'finance', 'writing', 'hygiene']",graduate,Blog Writer
+"['design', 'analytics']",12th pass,Police Constable
+"['finance', 'healthcare', 'science']",12th pass,Telecaller
+"['patience', 'coding']",graduate,Cloud Support Associate
+"['finance', 'patience', 'outdoor work', 'science']",10th pass,Video Editor
+"['marketing', 'sales', 'design', 'healthcare']",graduate,Network Administrator
+"['science', 'analytics', 'teaching', 'marketing']",12th pass,Tailor
+"['hygiene', 'writing']",12th pass,Content Writer
+"['writing', 'healthcare', 'communication']",12th pass,Police Constable
+"['mechanical', 'patience']",12th pass,E-commerce Executive
+"['coding', 'science']",graduate,Data Entry Operator
+"['marketing', 'outdoor work', 'healthcare', 'sales']",graduate,Auto Mechanic
+"['outdoor work', 'sales']",12th pass,Data Analyst
+"['hygiene', 'finance']",12th pass,Retail Sales Associate
+"['technical', 'science', 'healthcare']",10th pass,Photographer Assistant
+"['sales', 'technical']",graduate,Mobile App Developer
+"['hygiene', 'healthcare', 'coding', 'writing']",10th pass,Nursing Assistant
+"['technical', 'analytics']",12th pass,Web Developer
+"['technical', 'patience', 'outdoor work', 'coding']",12th pass,Front Office Executive
+"['analytics', 'marketing']",graduate,Online Tutor
+"['patience', 'writing']",10th pass,Online Tutor
+"['design', 'coding', 'teaching']",10th pass,Front Office Executive
+"['writing', 'finance']",12th pass,Python Programmer
+"['patience', 'science', 'outdoor work', 'analytics']",12th pass,Graphic Designer
+"['analytics', 'sales']",graduate,Data Analyst
+"['coding', 'marketing']",12th pass,Hotel Receptionist
+"['writing', 'technical', 'communication']",graduate,Data Analyst
+"['hygiene', 'technical']",12th pass,Digital Marketer
+"['hygiene', 'analytics', 'science', 'healthcare']",10th pass,Online Course Instructor
+"['healthcare', 'coding', 'technical']",10th pass,Agricultural Field Assistant
+"['marketing', 'mechanical']",10th pass,Cloud Support Associate
+"['mechanical', 'writing', 'outdoor work']",10th pass,Auto Mechanic
+"['science', 'marketing', 'sales', 'technical']",10th pass,Customer Support Executive
+"['finance', 'creative']",10th pass,Nursing Assistant
+"['outdoor work', 'creative', 'finance']",12th pass,Photographer Assistant
+"['hygiene', 'finance']",12th pass,Machine Learning Intern
+"['creative', 'science', 'technical', 'writing']",graduate,Security Guard
+"['outdoor work', 'healthcare']",12th pass,Delivery Executive
+"['technical', 'teaching', 'patience']",10th pass,Machine Learning Intern
+"['mechanical', 'analytics', 'science']",graduate,Auto Mechanic
+"['hygiene', 'design', 'analytics']",graduate,SEO Analyst
+"['coding', 'healthcare', 'teaching', 'science']",10th pass,Security Guard
+"['patience', 'outdoor work', 'mechanical', 'teaching']",graduate,Beautician
+"['communication', 'creative']",12th pass,E-commerce Executive
+"['teaching', 'outdoor work', 'hygiene', 'communication']",graduate,UI/UX Designer
+"['sales', 'mechanical', 'finance']",12th pass,Telecaller
+"['analytics', 'technical', 'patience', 'finance']",12th pass,Telecaller
+"['technical', 'design', 'healthcare', 'mechanical']",12th pass,Graphic Designer
